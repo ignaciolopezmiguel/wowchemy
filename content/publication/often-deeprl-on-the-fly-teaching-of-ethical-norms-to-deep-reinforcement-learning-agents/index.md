@@ -9,6 +9,7 @@ authors:
   - Ezio Bartocci
   - Thomas Eiter
   - Martin Tappler
+doi: 10.3233/FAIA251200
 publication: In the 28th European Conference on Artificial Intelligence
 publication_short: In *ECAI'25*
 abstract: >-

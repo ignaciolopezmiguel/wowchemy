@@ -7,6 +7,7 @@ authors:
   - Ezio Bartocci
   - Thomas Eiter
   - Martin Tappler
+doi: 10.48550/arXiv.2607.07235
 publication: arXiv
 publication_short: In *arXiv*
 abstract: >-
