@@ -24,6 +24,14 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Visiting Researcher
+          company: Amazon Web Services (AWS)
+          company_url: ''
+          company_logo: aws
+          location: Cambridge, UK
+          date_start: '2026-10-01'
+          date_end: ''
+          description: Learning formal models of cloud services with inductive logic programming (FastLAS), using them to guide verified Java-to-Rust translation (Verus, bisimulation), and model-based testing to align Rust reimplementations with production Java services.
         - title: Formal Verification Engineer
           company: CERN
           company_url: ''

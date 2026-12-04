@@ -8,8 +8,10 @@ authors:
   - Thomas Eiter
   - Martin Tappler
 doi: 10.48550/arXiv.2607.07235
-publication: arXiv
-publication_short: In *arXiv*
+publication: In the 40th Annual Conference on Neural Information Processing Systems (NeurIPS)
+publication_short: In *NeurIPS'26*
+url_pdf: https://openreview.net/forum?id=uSYUHzQCCR
+url_poster: uploads/orcaid_neurips2026_poster.pdf
 abstract: >-
   Explainability remains a key issue in reinforcement learning (RL). Distilling an interpretable policy 
   from an agent trained in a complex environment is particularly challenging when the action space is continuous. 
@@ -24,7 +26,7 @@ abstract: >-
 draft: false
 featured: false
 image:
-  filename: image_orcaid.png
+  caption: ORCAID poster at NeurIPS 2026
   focal_point: Smart
   preview_only: false
 date: 2026-07-09T08:24:40.295Z
